@@ -10,7 +10,7 @@ const Header = () => {
         <div className="logo-section">
           <Link to="/" className="logo">
             <Monitor className="logo-icon" size={28} />
-            <span className="logo-text">هلال كمبيوتر</span>
+            <span className="logo-text">متجر كمبيوتر</span>
           </Link>
         </div>
         
